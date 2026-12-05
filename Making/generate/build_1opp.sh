@@ -1,0 +1,3 @@
+#!/system/bin/sh
+SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd)
+exec sh "$SCRIPT_DIR/build.sh" 1opp
